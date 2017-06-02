@@ -10,3 +10,4 @@ Or within a day:
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/calendar_2.PNG)
 
 
+There are three options of the timeframe: Month, Week and Day.
