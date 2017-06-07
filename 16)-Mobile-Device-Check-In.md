@@ -1,0 +1,7 @@
+## Overview
+An iOS app for the check-in feature is also implemented. A use case for that will be, the company can provide device, e.g. An iPad, on the front desk, and the customers can check in themselves. 
+
+## Sign-In
+First, open the app. Then the user can sign in using the blue "Sign-in" at the bottom.
+
+![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/ipad_signin_1.png)
