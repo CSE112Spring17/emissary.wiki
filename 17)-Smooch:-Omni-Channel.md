@@ -17,6 +17,8 @@ Smooch provides the API for integration. First defining the script for integrati
 
 ## Use Case
 Now the user can interact on any of these channels. For example, here is the Facebook Messenger channel:
+
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_messenger.jpg)
+
 By following the instruction given by the bot, the user can set up appointments, cancel appointments, and make changes.
 
