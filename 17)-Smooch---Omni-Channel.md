@@ -15,6 +15,7 @@ Smooch provides the API for integration. First defining the script for integrati
 
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_1.png)
 
+## Use Case
 Now the user can interact on any of these channels. For example, here is the Facebook Messenger channel:
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_messenger.jpg)
 
