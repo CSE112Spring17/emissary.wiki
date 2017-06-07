@@ -1,0 +1,20 @@
+## Overview
+Smooch is a online platform to create conversational experiences for customers. Using the Smooch API, we can manage conversations across channels with one API and integrate it into our website.
+![](https://smooch.io/sm_logo_fb.jpg)
+
+We are using Smooch to integrate the Omni-Channal function.
+![](https://ph-files.imgix.net/95135377-7219-4fee-ad45-7e213c2cdf2a?auto=format&auto=compress&codec=mozjpeg&cs=strip&w=644.3349753694582&h=360.00000000000006)
+
+## Implementation
+Smooch provides the API for integration. First defining the script for integration. We have integrated these channel:
+1. Mailgun
+2. Facebook Messenger
+3. Slack
+4. Telegram
+5. Twilio (SMS)
+
+![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_1.png)
+
+Now the user can interact on any of these channels. For example, here is the Facebook Messenger channel:
+![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_messenger.jpg)
+
