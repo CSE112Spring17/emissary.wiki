@@ -23,3 +23,6 @@ Now the user can interact on any of these channels. For example, here is the Fac
 By following the instruction given by the bot, the user can set up appointments, cancel appointments, and make changes.
 
 ## Use Case - Slack
+
+The Slack integration allows the customer to interact with a bot on the Slack channel. the user can set up appointments, cancel appointments, and make changes.
+![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_slack.png)
