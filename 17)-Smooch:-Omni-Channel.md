@@ -2,7 +2,7 @@
 Smooch is a online platform to create conversational experiences for customers. Using the Smooch API, we can manage conversations across channels with one API and integrate it into our website.
 ![](https://smooch.io/sm_logo_fb.jpg)
 
-We are using Smooch to integrate the Omni-Channel function.
+We are using Smooch to integrate the Omni-Channel function. Omnichannel is a cross-channel business model that companies use to improve their customer experience. The approach is to include channels such as physical locations, FAQ webpages, social media, live web chats, mobile applications and telephone communication.
 ![](https://ph-files.imgix.net/95135377-7219-4fee-ad45-7e213c2cdf2a?auto=format&auto=compress&codec=mozjpeg&cs=strip&w=644.3349753694582&h=360.00000000000006)
 
 ## Implementation
