@@ -7,4 +7,4 @@ First, open the app. Then the user can sign in using the blue "Sign-in" at the b
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/ipad_signin_1.png)
 
 Then, the user will be prompt to sign in with their information.
-https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/ipad_2.png
+![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/ipad_2.png)
