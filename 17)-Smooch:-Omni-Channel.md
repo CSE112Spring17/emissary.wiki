@@ -6,7 +6,7 @@ We are using Smooch to integrate the Omni-Channel function. Omnichannel is a cro
 ![](https://ph-files.imgix.net/95135377-7219-4fee-ad45-7e213c2cdf2a?auto=format&auto=compress&codec=mozjpeg&cs=strip&w=644.3349753694582&h=360.00000000000006)
 
 ## Implementation
-Smooch provides the API for integration. First defining the script for integration. We have integrated these channel:
+Smooch provides the API for integration. First defining the script for integration. Just need to log into the Smooch admin website and configure the corresponding channels. We have integrated these channel:
 1. Mailgun
 2. Facebook Messenger
 3. Slack
