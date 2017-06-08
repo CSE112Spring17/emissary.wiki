@@ -15,10 +15,11 @@ Smooch provides the API for multi-channel integration. First define the script f
 
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_1.png)
 
-## Use Case
+## Use Case - Messenger
 Now the user can interact on any of these channels. For example, here is the Facebook Messenger channel:
 
 ![](https://github.com/CSE112Spring17/emissary/blob/DevSlack/wiki/smooch_messenger.jpg)
 
 By following the instruction given by the bot, the user can set up appointments, cancel appointments, and make changes.
 
+## Use Case - Slack
