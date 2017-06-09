@@ -29,7 +29,6 @@ Selenium is a testing framework that allows test scripts to be made through reco
 
 ####**Istanbul**  
 Istanbul is a Javascript code coverage tool to track statement, branch, and function coverage.
->![Istanbul Screenshot](https://36.media.tumblr.com/808591568b6ab7adae079f4f94af9976/tumblr_o47f5yO97F1u5w5b9o3_r1_500.png)
 
 ####**NPM**  
 Node package manager used as the default package manager for the JavaScript runtime environment, Node.js. The npm runs through the command lines and manages the dependencies for our application. 
