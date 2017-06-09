@@ -39,7 +39,7 @@ Google Analytics allows the owner of Emissary to see analytics like page views, 
 
 **Note**:  Google Analytics can only work with the specific Gmail account linked to the analytics run on the site.
 
-####**[[Smooch Integration|12) Smooch Integration]]**  
+####**[[Smooch Integration|17) Smooch: Omni Channel]]**  
 Please refer to the Smooch Integration page for more details.
 
 **Note**: Be sure to use your own access keys to link to your own accounts for services like New Relic, Istanbul, etc...
