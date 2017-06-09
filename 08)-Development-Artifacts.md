@@ -35,11 +35,6 @@
 * keep the product simple and sexy so that the users will enjoy it.
 * sell and license the service so that I can make income. 
 
-### Relation Diagram
->![Relation Diagram](https://41.media.tumblr.com/b956779bb287a08563330d45db197c18/tumblr_o47f5yO97F1u5w5b9o4_r1_1280.png)
-
-### Use Case Diagram
->![Use Case Diagram](https://41.media.tumblr.com/9ba3db1842dc99177511b116ec840b4d/tumblr_o443tqi2vh1u5w5b9o1_1280.png)
 
 ### Activity Diagrams
 >![Sign Up]
@@ -50,10 +45,6 @@
 
 >![Add Employee]
 (https://41.media.tumblr.com/69887da1c947b7d7e7a575ff2da8e19c/tumblr_o443tqi2vh1u5w5b9o10_r1_1280.png)
-
->![General Activity](https://41.media.tumblr.com/78f56b7db9e1b14f302960a790ca964f/tumblr_o443tqi2vh1u5w5b9o3_r1_1280.png)
-
->![Visitor Checks In](https://41.media.tumblr.com/1b1bfc4103ea1323cccb02a728695a3a/tumblr_o443tqi2vh1u5w5b9o4_r1_1280.png)
 
 ### Wireframes
 >[Visitor Check-In](https://www.fluidui.com/editor/live/preview/p_lM6OmZtHrSsXGQ1sh9eKU8IVvkyAZtqZ.1454291712580)
