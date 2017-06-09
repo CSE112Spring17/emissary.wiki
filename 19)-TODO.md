@@ -1,8 +1,8 @@
 As with any project under time constraints, some good ideas have been left on the back burner while others, though incorporated, could be improved upon.  The following features are a good idea to look into to integrating with Emissary:
 
-* Contact us/Email notification - Done
+* Contact us/Email notification - **Done**
 
-* Customer interaction (ie: Intercom.io) - Done with Smooch
+* Customer interaction (ie: Intercom.io) - **Done with Smooch**
 
 * Stripe (for payment)
 * * Stripe can only be tested on HTTPS, so we could not figure out how to run the application locally.
