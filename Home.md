@@ -1,7 +1,7 @@
-![Emissary](https://40.media.tumblr.com/85fc2f3596db975796d77740cecaef6f/tumblr_o440us5LHF1rqkbduo1_250.png)
+![Omni](https://github.com/CSE112Spring17/emissary/blob/Dev/client/assets/images/logo-omni2.png)
 ---
 
-[Emissary](http://webstormtroopers.herokuapp.com) is a web application designed to streamline the check-in process for small businesses.  
+[Omni]() is a web application designed to streamline the check-in process for small businesses.  
 **This web application was developed and tested using Google Chrome.**
 
 ---
